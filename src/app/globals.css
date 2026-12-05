@@ -31,7 +31,7 @@
   --font-heading: var(--font-sans);
 
   /* Largeur du contenu (max-w-content) */
-  --container-content: 48rem;
+  --container-content: 68rem;
 
   /* Rayons */
   --radius-sm: calc(var(--radius) * 0.6);
