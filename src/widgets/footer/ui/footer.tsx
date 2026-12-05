@@ -1,13 +1,14 @@
 import { profile } from "@/entities/profile";
 import { SITE } from "@/shared/config";
 import { Container } from "@/shared/ui/container";
+import { CopyrightYear } from "./copyright-year";
 
 export function Footer() {
   return (
     <footer>
       <Container className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 py-8 font-mono text-xs text-body sm:py-10 sm:text-sm">
         <p>
-          © {SITE.copyrightYear} / {profile.fullName}
+          © <CopyrightYear /> / {profile.fullName}
         </p>
         <a
           href={SITE.sourceUrl}
