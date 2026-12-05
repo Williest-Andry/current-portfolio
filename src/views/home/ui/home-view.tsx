@@ -1,3 +1,4 @@
+import { Education } from "@/widgets/education";
 import { Experience } from "@/widgets/experience";
 import { Header } from "@/widgets/header";
 import { Hero } from "@/widgets/hero";
@@ -13,6 +14,7 @@ export function HomeView() {
         <Experience />
         <Projects />
         <Skills />
+        <Education />
       </main>
     </>
   );
