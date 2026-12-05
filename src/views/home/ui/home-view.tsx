@@ -1,3 +1,5 @@
+import { buildPersonSchema } from "@/entities/profile";
+import { JsonLd } from "@/shared/ui/json-ld";
 import { Education } from "@/widgets/education";
 import { Experience } from "@/widgets/experience";
 import { Footer } from "@/widgets/footer";
@@ -10,6 +12,7 @@ import { Skills } from "@/widgets/skills";
 export function HomeView() {
   return (
     <>
+      <JsonLd data={buildPersonSchema()} />
       <Header />
       <main className="flex-1">
         <Hero />

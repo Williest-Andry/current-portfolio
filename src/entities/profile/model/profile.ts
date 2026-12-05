@@ -9,7 +9,7 @@ export const profile: Profile = {
   intro:
     "Je conçois des architectures simples et propres, du code maintenable et des interfaces utilisables. Récemment, j'ai intégré le nouveau front-office de Madadiaspora chez AllForOne avec Next.js et TypeScript. Auparavant, j'ai refactorisé en solo Tapakila, une plateforme de réservation de billets d'événements avec API REST sécurisée.",
   cvUrl:
-    "https://drive.google.com/file/d/1xsc87H3w37evb_sMPgTFVEOgg4GPgiHN/view?usp=sharing",
+    "https://drive.google.com/file/d/1VVCPSRKy_FLxkZndyuI6T_wYyqy3rQQ7/view?usp=sharing",
   links: [
     {
       label: "GitHub",
