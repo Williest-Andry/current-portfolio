@@ -2,6 +2,7 @@ import { Experience } from "@/widgets/experience";
 import { Header } from "@/widgets/header";
 import { Hero } from "@/widgets/hero";
 import { Projects } from "@/widgets/projects";
+import { Skills } from "@/widgets/skills";
 
 export function HomeView() {
   return (
@@ -11,6 +12,7 @@ export function HomeView() {
         <Hero />
         <Experience />
         <Projects />
+        <Skills />
       </main>
     </>
   );
